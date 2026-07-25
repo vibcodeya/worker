@@ -1,13 +1,25 @@
 {
-  "name": "worker",
+  "name": "cloudflare-inventory-manager",
   "version": "0.1.0",
-  "description": "A worker project",
-  "main": "index.js",
+  "private": true,
+  "type": "module",
+  "description": "A Cloudflare Workers + React inventory management system.",
   "scripts": {
-    "start": "node index.js",
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "dev": "vite --host 0.0.0.0",
+    "build": "tsc -b && vite build",
+    "preview": "vite preview --host 0.0.0.0",
+    "deploy": "wrangler deploy",
+    "cf-typegen": "wrangler types"
   },
-  "keywords": [],
-  "author": "",
-  "license": "MIT"
+  "dependencies": {
+    "react": "latest",
+    "react-dom": "latest"
+  },
+  "devDependencies": {
+    "@types/react": "latest",
+    "@types/react-dom": "latest",
+    "typescript": "latest",
+    "vite": "latest",
+    "wrangler": "latest"
+  }
 }
